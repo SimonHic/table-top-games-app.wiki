@@ -32,9 +32,9 @@ _For example:_
 (IMAGE GOES HERE)
 
 
-## 3.) View SAVEDFORLATER Notes
+## 3.) View SAVEDFORLATER Games
 
-The third option displays ALL Saved for later Games (all games with isGameSaved set to true). These are the notes that have been selected to be SAVED FOR LATER.
+The third option displays ALL Saved for later Games (all games with isGameSaved set to true). These are the games that have been selected to be SAVED FOR LATER.
 
 _For example:_
 
