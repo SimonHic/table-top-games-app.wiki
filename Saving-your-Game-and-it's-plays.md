@@ -6,8 +6,8 @@ _(...again 😭 )_
 
 Now if we select this option, it will seem like nothing has happened:
 
-[image goes here]
+![image](https://user-images.githubusercontent.com/114397209/235338682-360181ce-2103-42dd-9116-a6393075cd3c.png)
 
 But you will notice a **mega** difference in either the _games.json_ or _games.xml_ and you'll gaze upon the glorious Games with their respected Plays you have created in its stored format:
 
-[image goes here]
+![image](https://user-images.githubusercontent.com/114397209/235338693-8afe008a-5200-4cee-80a8-38503c9f135d.png)
