@@ -1,6 +1,6 @@
 Now, after creating those beautiful Games and Plays, I'm sure you want to see them! So navigate back to the main menu and select option 2.
 
-(IMAGE GOES HERE)
+![image](https://user-images.githubusercontent.com/114397209/235338503-cb83d2fa-cd4f-470f-8cab-09c3f03e68b2.png)
 
 You will now notice that you will be brought to a submenu **DUNDUNDUN!** but don't you worry, I will explain to you what each do in just a second.
 
