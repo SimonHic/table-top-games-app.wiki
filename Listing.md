@@ -6,11 +6,11 @@ You will now notice that you will be brought to a submenu **DUNDUNDUN!** but don
 
 First I want to say to those who have not created a Game OR a Play: _Think you're slick huh?_ Go back and make some Games! Otherwise you will be greeted with this error log:
 
-(IMAGE GOES HERE)
+image goes here
 
 Now continuing on you will see a list of three options:
 
-(IMAGE GOES HERE)
+![image](https://user-images.githubusercontent.com/114397209/235338435-7d52d818-4139-4c08-86a5-b094b73e891a.png)
 
 ## 1.) View ALL Games stored
 
@@ -18,7 +18,7 @@ The first displays **_ALL_** Games that are currently existing in the system, th
 
 _For example:_
 
-(IMAGE GOES HERE)
+![image](https://user-images.githubusercontent.com/114397209/235338455-885add70-f925-43d9-9179-6e675444f436.png)
 
 IMPORTANT: Notice how one of my Games has a parameter called **isGameSaved** and its equal to true. This allows the system to pick up that it should be listed under any Saved sections, you will see more of this later. 
 
@@ -29,7 +29,7 @@ The second displays _**ALL RUNNING**_ Games. These are the games that haven't be
 
 _For example:_
 
-(IMAGE GOES HERE)
+![image](https://user-images.githubusercontent.com/114397209/235338470-1ed48fce-8232-4542-8b05-8d63883bdf55.png)
 
 
 ## 3.) View SAVEDFORLATER Games
@@ -38,7 +38,7 @@ The third option displays ALL Saved for later Games (all games with isGameSaved 
 
 _For example:_
 
-(IMAGE GOES HERE)
+![image](https://user-images.githubusercontent.com/114397209/235338475-291c141e-d664-4736-b111-1199822d8c6a.png)
 
 ## 0.) Exit
 
